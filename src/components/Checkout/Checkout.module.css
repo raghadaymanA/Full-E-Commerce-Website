@@ -1,0 +1,531 @@
+.billingContainer {
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 80px 80px 140px;
+  width: 100%;
+}
+
+.billingLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: start;
+}
+
+.billingForm {
+  width: 100%;
+}
+
+.mainTitle {
+  font-size: 36px;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 48px;
+}
+
+.formGroup {
+  margin-bottom: 32px;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 16px;
+  color: #00000066;
+  margin-bottom: 8px;
+}
+
+.input {
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #000;
+  transition: background 0.3s;
+}
+
+.input:focus {
+  outline: none;
+  background: #e8e8e8;
+}
+
+.checkboxGroup {
+  margin-top: 24px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #000;
+}
+
+.checkbox {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  accent-color: #db4444;
+}
+
+.orderSummary {
+  width: 100%;
+  padding: 32px 0;
+}
+
+.cartItems {
+  margin-bottom: 16px;
+}
+
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.itemInfo {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.itemImage {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.itemName {
+  font-size: 16px;
+  color: #000;
+}
+
+.itemPrice {
+  font-size: 16px;
+  color: #000;
+  font-weight: 400;
+}
+
+.orderTotals {
+  padding-top: 8px;
+  margin-bottom: 16px;
+
+
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 16px;
+  color: #000;
+  
+}
+
+.totalRow:not(:last-child) {
+  border-bottom: 1px solid #00000033;
+}
+.finalTotal {
+
+  margin-top: 0;
+  padding-top: 12px;
+}
+
+
+.finalTotal span:last-child {
+  font-weight: 500;
+}
+
+.paymentMethods {
+  margin-bottom: 16px;
+ 
+
+}
+
+.paymentOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  cursor: pointer;
+  border: none;
+}
+
+.radio {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #db4444;
+  margin-right: 16px;
+}
+
+.paymentLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  color: #000;
+  flex: 1;
+}
+
+.paymentLogos {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.paymentLogo {
+  height: 28px;
+  width: 50px;
+  object-fit: cover;
+}
+
+.couponSection {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+
+  padding-top: 16px;
+}
+
+.couponInput {
+  flex: 1;
+  height: 56px;
+  padding: 0 24px;
+  border: 1.5px solid #000;
+  border-radius: 4px;
+  font-size: 16px;
+  color: #000;
+}
+
+.couponInput::placeholder {
+  color: #00000080;
+}
+
+.couponInput:focus {
+  outline: none;
+  border-color: #db4444;
+}
+
+.couponButton {
+  height: 56px;
+  padding: 0 48px;
+  background: #db4444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+  white-space: nowrap;
+}
+
+.couponButton:hover {
+  background: #c93a3a;
+}
+
+.placeOrderButton {
+  width: auto;         
+  max-width: 200px;     
+  padding: 0 48px;  
+  height: 56px;
+  background: #db4444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.placeOrderButton:hover {
+  background: #c93a3a;
+}
+
+@media (max-width: 1024px) {
+  .billingContainer {
+    padding: 60px 20px 100px;
+  }
+
+  .billingLayout {
+    gap: 60px;
+  }
+
+  .mainTitle {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .billingLayout {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .orderSummary {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .billingContainer {
+    padding: 40px 16px 80px;
+  }
+
+  .mainTitle {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+
+  .formGroup {
+    margin-bottom: 24px;
+  }
+
+  .formGroup label {
+    font-size: 15px;
+  }
+
+  .input {
+    height: 48px;
+    font-size: 15px;
+  }
+
+  .checkboxLabel {
+    font-size: 15px;
+  }
+
+  .itemName,
+  .itemPrice,
+  .totalRow,
+  .paymentLabel {
+    font-size: 15px;
+  }
+
+  .couponInput,
+  .couponButton,
+  .placeOrderButton {
+    height: 52px;
+    font-size: 15px;
+  }
+
+  .billingLayout {
+    gap: 50px;
+  }
+}
+
+@media (max-width: 640px) {
+  .billingContainer {
+    padding: 32px 12px 60px;
+  }
+
+  .mainTitle {
+    font-size: 24px;
+    margin-bottom: 28px;
+  }
+
+  .formGroup {
+    margin-bottom: 20px;
+  }
+
+  .formGroup label {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .input {
+    height: 46px;
+    font-size: 14px;
+    padding: 0 14px;
+  }
+
+  .checkboxLabel {
+    font-size: 14px;
+    gap: 12px;
+  }
+
+  .checkbox {
+    width: 20px;
+    height: 20px;
+  }
+
+  .cartItem {
+    margin-bottom: 20px;
+  }
+
+  .itemInfo {
+    gap: 16px;
+  }
+
+  .itemImage {
+    width: 48px;
+    height: 48px;
+  }
+
+  .itemName,
+  .itemPrice {
+    font-size: 14px;
+  }
+
+  .totalRow {
+    font-size: 14px;
+    padding: 14px 0;
+  }
+
+  .paymentOption {
+    padding: 14px 0;
+    flex-wrap: wrap;
+  }
+
+  .paymentLabel {
+    font-size: 14px;
+    gap: 10px;
+  }
+
+  .paymentLogos {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: 8px;
+  }
+
+  .paymentLogo {
+    height: 24px;
+  }
+
+  .couponSection {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .couponInput {
+    width: 100%;
+    height: 48px;
+    font-size: 14px;
+    padding: 0 16px;
+  }
+
+  .couponButton {
+    width: 100%;
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .placeOrderButton {
+    height: 50px;
+    font-size: 15px;
+  }
+
+  .billingLayout {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .billingContainer {
+    padding: 24px 10px 50px;
+  }
+
+  .mainTitle {
+    font-size: 22px;
+    margin-bottom: 24px;
+  }
+
+  .formGroup {
+    margin-bottom: 18px;
+  }
+
+  .input {
+    height: 44px;
+    font-size: 14px;
+    padding: 0 12px;
+  }
+
+  .checkboxLabel {
+    font-size: 13px;
+  }
+
+  .itemImage {
+    width: 44px;
+    height: 44px;
+  }
+
+  .itemName,
+  .itemPrice,
+  .totalRow,
+  .paymentLabel {
+    font-size: 13px;
+  }
+
+  .radio {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+  }
+
+  .couponInput,
+  .couponButton {
+    height: 46px;
+    font-size: 13px;
+  }
+
+  .placeOrderButton {
+    height: 48px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .billingContainer {
+    padding: 20px 8px 40px;
+  }
+
+  .mainTitle {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .formGroup {
+    margin-bottom: 16px;
+  }
+
+  .formGroup label {
+    font-size: 13px;
+  }
+
+  .input {
+    height: 42px;
+    font-size: 13px;
+  }
+
+  .itemInfo {
+    gap: 12px;
+  }
+
+  .itemImage {
+    width: 40px;
+    height: 40px;
+  }
+
+  .itemName,
+  .itemPrice,
+  .totalRow,
+  .paymentLabel {
+    font-size: 12px;
+  }
+
+  .couponInput,
+  .couponButton,
+  .placeOrderButton {
+    height: 44px;
+    font-size: 13px;
+  }
+}

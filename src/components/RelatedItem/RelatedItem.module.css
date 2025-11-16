@@ -1,0 +1,184 @@
+.relatedItem {
+  margin-top: 100px;
+  margin-bottom: 80px;
+  max-width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.sectionTitle {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tag {
+  color: #DB4444;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tag::before {
+  content: '';
+  width: 20px;
+  height: 40px;
+  background: #DB4444;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.navArrows {
+  display: flex;
+  gap: 8px;
+}
+
+.navArrows button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: #F5F5F5;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  box-shadow: none;
+}
+
+.navArrows button:hover {
+  background: #DB4444;
+  color: #fff;
+}
+
+.navArrows button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.navArrows button svg {
+  width: 24px;
+  height: 24px;
+}
+
+.scrollContainer {
+  position: relative;
+}
+
+.productsScroll {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 20px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.productsScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.productsScroll > div {
+  min-width: 250px;
+  flex-shrink: 0;
+}
+
+.scrollArrow {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .scrollArrow {
+    display: flex;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #F5F5F5;
+    border: none;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: all 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .scrollArrow:hover {
+    background: #DB4444;
+    color: #fff;
+  }
+
+  .scrollArrow:focus {
+    outline: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .scrollArrow svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 2.5;
+  }
+
+  .scrollArrowLeft {
+    left: -23px;
+  }
+
+  .scrollArrowRight {
+    right: -23px;
+  }
+
+  .navArrows {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .scrollArrowLeft {
+    left: 0;
+  }
+
+  .scrollArrowRight {
+    right: 0;
+  }
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+.error {
+  text-align: center;
+  padding: 40px;
+  color: #e74c3c;
+}
+
+.error button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 20px;
+  background: #db4444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,358 @@
+.container {
+  max-width: 1305px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.loginSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 130px;
+  align-items: center;
+  min-height: 600px;
+}
+
+.imageContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  min-height: 600px;
+}
+
+.loginImage {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: high-quality;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 40px;
+}
+
+.formContent {
+  max-width: 370px;
+  width: 100%;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0.04em;
+  margin: 0 0 24px 0;
+  color: #000;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 0 0 48px 0;
+  color: #000;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.inputGroup {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 0 0 8px 0;
+  font-size: 16px;
+  line-height: 24px;
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+  outline: none;
+  background: transparent;
+  transition: border-color 0.3s;
+}
+
+.input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.input:focus {
+  border-bottom-color: #DB4444;
+}
+
+.actionContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 0;
+}
+
+.loginButton {
+  background: #DB4444;
+  color: #FAFAFA;
+  border: none;
+  padding: 16px 48px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+  white-space: nowrap;
+}
+
+.loginButton:hover {
+  background: #c23838;
+}
+
+.forgotPassword {
+  color: #DB4444;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.forgotPassword:hover {
+  color: #c23838;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 50px 20px;
+  }
+
+  .loginSection {
+    grid-template-columns: 1fr;
+    gap: 60px;
+    min-height: auto;
+  }
+
+  .imageContainer {
+    min-height: 450px;
+    padding: 0;
+  }
+
+  .loginImage {
+    max-width: 100%;
+  }
+
+  .formContainer {
+    padding: 0 20px;
+  }
+
+  .formContent {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    padding: 40px 16px;
+  }
+
+  .loginSection {
+    gap: 50px;
+  }
+
+  .imageContainer {
+    min-height: 400px;
+    padding: 0;
+  }
+
+  .loginImage {
+    max-width: 100%;
+  }
+
+  .formContainer {
+    padding: 0 16px;
+  }
+
+  .title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+
+  .form {
+    gap: 35px;
+  }
+
+  .actionContainer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .loginButton {
+    width: 100%;
+    text-align: center;
+  }
+
+  .forgotPassword {
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 30px 16px;
+  }
+
+  .loginSection {
+    gap: 40px;
+  }
+
+  .imageContainer {
+    min-height: 350px;
+    padding: 0;
+  }
+
+  .loginImage {
+    max-width: 100%;
+  }
+
+  .formContainer {
+    padding: 0 12px;
+  }
+
+  .title {
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 16px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 32px;
+  }
+
+  .form {
+    gap: 30px;
+  }
+
+  .input {
+    font-size: 15px;
+    padding: 0 0 6px 0;
+  }
+
+  .loginButton {
+    padding: 14px 40px;
+    font-size: 15px;
+  }
+
+  .forgotPassword {
+    font-size: 15px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 12px;
+  }
+
+  .loginSection {
+    gap: 35px;
+  }
+
+  .imageContainer {
+    min-height: 250px;
+    padding: 15px;
+  }
+
+  .loginImage {
+    max-width: 240px;
+  }
+
+  .formContainer {
+    padding: 0 8px;
+  }
+
+  .title {
+    font-size: 22px;
+    line-height: 26px;
+    margin-bottom: 14px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    line-height: 18px;
+    margin-bottom: 28px;
+  }
+
+  .form {
+    gap: 25px;
+  }
+
+  .input {
+    font-size: 14px;
+  }
+
+  .loginButton {
+    padding: 12px 36px;
+    font-size: 14px;
+  }
+
+  .forgotPassword {
+    font-size: 14px;
+  }
+}
+
+
+@media (max-width: 375px) {
+  .container {
+    padding: 20px 10px;
+  }
+
+  .imageContainer {
+    min-height: 220px;
+    padding: 12px;
+  }
+
+  .loginImage {
+    max-width: 200px;
+  }
+
+  .title {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+  }
+
+  .loginButton {
+    padding: 12px 32px;
+    font-size: 13px;
+  }
+
+  .forgotPassword {
+    font-size: 13px;
+  }
+}
